@@ -1,5 +1,6 @@
 /* UploadSection.module.css */
 
+/* Existing Spinner Styles */
 .spinner {
   display: inline-block;
   width: 20px;
@@ -16,6 +17,7 @@
   }
 }
 
+/* Fade In Animation */
 .fadeIn {
   opacity: 0;
   animation: fadeIn 0.6s ease-out forwards;
@@ -30,4 +32,60 @@
     opacity: 1;
     transform: translateY(0);
   }
+}
+
+/* New Analytics Section Styling */
+.chartContainer {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.chartContainer:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1f2937; /* gray-800 */
+  margin-bottom: 1rem;
+}
+
+/* Time Range Buttons */
+.timeButtons {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.timeButton {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background-color: #e5e7eb; /* gray-200 */
+  color: #1f2937; /* gray-800 */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.timeButton:hover {
+  background-color: #d1d5db; /* gray-300 */
+}
+
+.timeButtonActive {
+  background-color: #2563eb; /* blue-600 */
+  color: white;
+}
+
+/* Insights List */
+.insightsList {
+  list-style-type: disc;
+  padding-left: 1.25rem;
+  color: #374151; /* gray-700 */
+  line-height: 1.6;
 }
