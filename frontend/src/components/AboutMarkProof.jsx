@@ -5,38 +5,39 @@ import {
   ShieldCheckIcon,
   LightBulbIcon,
   DocumentTextIcon,
-  ArrowRightIcon,
 } from "@heroicons/react/24/outline";
 
 const features = [
   {
-    icon: DocumentTextIcon,
-    title: "Copyright Protection",
+    icon: LightBulbIcon,
+    title: "Automated Lighting & Device Control",
     description:
-      "Prove and retain ownership, even when your work is copied or reshared.",
+      "Lights, fans, and PCs turn off automatically when rooms are empty, helping save energy effortlessly.",
   },
   {
     icon: ShieldCheckIcon,
-    title: "Content Authentication",
+    title: "Energy Efficiency & Savings",
     description:
-      "Verify that files haven't been altered, ensuring authenticity.",
+      "Track real-time power usage and optimize energy consumption to reduce costs and wastage.",
   },
   {
-    icon: LightBulbIcon,
-    title: "Source Tracking",
-    description: "Identify the origin of leaks or illegal distribution.",
+    icon: DocumentTextIcon,
+    title: "Occupancy Tracking",
+    description:
+      "Monitor lab occupancy and seat availability with real-time data powered by AI-based detection.",
   },
   {
     icon: CheckCircleIcon,
-    title: "Brand Attribution",
-    description: "Ensure your name and brand stay connected to your content.",
+    title: "Remote Access & Management",
+    description:
+      "Control appliances from anywhere through a centralized dashboard on desktop or mobile.",
   },
 ];
 
 function AboutMarkProof() {
   return (
     <section
-      id="about-markproof"
+      id="about-smart-lab"
       className="relative isolate px-6 pt-24 lg:px-8 text-center min-h-[80vh] flex flex-col justify-start"
     >
       {/* Top Background */}
@@ -56,33 +57,33 @@ function AboutMarkProof() {
       {/* Content */}
       <div className="mx-auto max-w-3xl py-20 sm:py-24 lg:py-28">
         <h1 className="text-4xl font-bold tracking-tight text-gray-900 sm:text-6xl mb-6">
-          Why Digital Watermarking <br />
+          Why Smart Lab Automation <br />
           <span className="text-indigo-600">Matters Now More Than Ever</span>
         </h1>
         <p className="mt-6 text-lg leading-8 text-gray-600">
-          In an age of instant content sharing, watermarking ensures your
-          ownership, attribution, and authenticity stay intact—even after
-          duplication.
+          With rising energy costs and sustainability goals, Smart Lab Automation
+          ensures efficiency, reduces wastage, and makes labs more intelligent by
+          integrating IoT, real-time occupancy tracking, and remote control.
         </p>
       </div>
 
-      {/* What is Digital Watermarking */}
+      {/* What is Smart Lab Automation */}
       <section className="max-w-4xl mx-auto text-center py-16">
         <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-6">
-          What is Digital Watermarking?
+          What is Smart Lab Automation?
         </h2>
         <p className="text-gray-700 text-lg leading-relaxed">
-          Digital watermarking embeds invisible information directly into
-          images, videos, or documents. Whether visible or hidden, the data
-          remains intact even through edits and resharing, acting as a permanent
-          digital fingerprint.
+          Smart Lab Automation connects your lab equipment, lighting, and devices
+          to a centralized platform. It uses AI-based occupancy detection and IoT
+          controls to automatically manage energy usage, improve operational
+          efficiency, and support sustainability initiatives.
         </p>
       </section>
 
       {/* Features */}
       <section className="max-w-6xl mx-auto py-16">
         <h2 className="text-3xl sm:text-4xl font-bold text-center text-gray-900 mb-14">
-          Use Cases & Benefits
+          Key Features & Benefits
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 px-6">
           {features.map(({ icon: Icon, title, description }, idx) => (
@@ -109,10 +110,10 @@ function AboutMarkProof() {
       {/* CTA */}
       <div className="mt-20">
         <Link
-          to="/upload-section"
+          to="/dashboard"
           className="rounded-md bg-indigo-600 px-6 py-3 text-lg font-semibold text-white shadow-sm hover:bg-indigo-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600"
         >
-          Get Started Now
+          Go to Dashboard
         </Link>
       </div>
 

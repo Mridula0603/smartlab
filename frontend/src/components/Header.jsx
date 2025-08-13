@@ -71,10 +71,10 @@ function Header() {
 
   return (
     <>
-      <header className="absolute inset-x-0 top-0 z-40">
+      <header className="absolute inset-x-0 top-0 z-40 bg-white shadow-md">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <nav
-            className="flex items-center justify-between py-4 lg:py-6"
+            className="flex items-center justify-between py-4 lg:py-6 bg-white-100"
             aria-label="Global"
           >
             {/* Logo */}
@@ -82,7 +82,7 @@ function Header() {
               <a href="/" className="-m-1.5 p-1.5 flex items-center">
                 <span className="sr-only">Watermark Challenger</span>
                 <span className="text-2xl font-bold text-blue-600 hover:text-blue-500 transition-colors duration-200">
-                  Watermark Challenger
+                  Smart Lab Automation System
                 </span>
               </a>
             </div>
