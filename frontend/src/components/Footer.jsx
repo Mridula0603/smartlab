@@ -14,7 +14,7 @@ export default function Footer() {
               className="h-8 w-auto mb-4"
             />
             <p className="text-sm">
-              Protecting your digital creations with intelligent watermarking.
+              Making our TIET LABS sustainable smarter, faster, and easier to manage.
             </p>
             <div className="flex space-x-6 mt-6">
               <a href="#" className="text-gray-400 hover:text-white">
