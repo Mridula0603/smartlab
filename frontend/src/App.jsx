@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Routes, Route } from "react-router-dom";
+import ContactDetails from "./pages/ContactDetails";
 import CsedBlockPage from "./pages/CsedBlockPage";
 import LabOccupancyPage from "./pages/LabOccupancyPage";
 import Header from "./components/Header";
@@ -67,6 +68,7 @@ function App() {
           <Route path="/about-markproof" element={<AboutMarkProof />} />
           <Route path="/csed-block" element={<CsedBlockPage />} />
           <Route path="/lab-occupancy" element={<LabOccupancyPage />} />
+          <Route path="/contact-details" element={<ContactDetails />} />
           {/* <Route path="/auth" element={<AuthWindow />} /> */}
 
           {/* Upload Section: Pass login state and handler */}

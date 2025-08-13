@@ -53,39 +53,40 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Features Section */}
-          <div>
-            <h3 className="text-white text-base font-semibold mb-4">Features</h3>
-            <ul role="list" className="space-y-3">
-              <li>
-                <Link to="/how-it-works" className="text-sm hover:text-white">
-                  How It Works
-                </Link>
-              </li>
-              <li>
-                <Link to="/watermark-tools" className="text-sm hover:text-white">
-                  Watermark Tools
-                </Link>
-              </li>
-            </ul>
-          </div>
+       {/* Features Section */}
+<div className="text-center">
+  <h3 className="text-white text-lg font-semibold mb-6">Features</h3>
+  <ul role="list" className="space-y-4">
+    <li>
+      <Link to="/how-it-works" className="text-base hover:text-white">
+        How It Works
+      </Link>
+    </li>
+    <li>
+      <Link to="/watermark-tools" className="text-base hover:text-white">
+        Watermark Tools
+      </Link>
+    </li>
+  </ul>
+</div>
 
-          {/* Company Section */}
-          <div>
-            <h3 className="text-white text-base font-semibold mb-4">Company</h3>
-            <ul role="list" className="space-y-3">
-              <li>
-                <Link to="/#hero" className="text-sm hover:text-white">
-                  About Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/contact-details" className="text-sm hover:text-white">
-                  Contact Details
-                </Link>
-              </li>
-            </ul>
-          </div>
+{/* Company Section */}
+<div className="text-center">
+  <h3 className="text-white text-lg font-semibold mb-6">Company</h3>
+  <ul role="list" className="space-y-4">
+    <li>
+      <Link to="/#hero" className="text-base hover:text-white">
+        About Us
+      </Link>
+    </li>
+    <li>
+      <Link to="/contact-details" className="text-base hover:text-white">
+        Contact Details
+      </Link>
+    </li>
+  </ul>
+</div>
+
 
           {/* Empty columns to preserve layout */}
           <div></div>
