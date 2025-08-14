@@ -63,8 +63,8 @@ export default function Footer() {
       </Link>
     </li>
     <li>
-      <Link to="/watermark-tools" className="text-base hover:text-white">
-        Watermark Tools
+      <Link to="/upload-section" className="text-base hover:text-white">
+        Our Analysis
       </Link>
     </li>
   </ul>
@@ -95,7 +95,7 @@ export default function Footer() {
 
         <div className="mt-12 border-t border-gray-700 pt-8">
           <p className="text-sm text-center">
-            © {new Date().getFullYear()} Watermarking Company, Inc. All rights reserved.
+            © {new Date().getFullYear()} Smart Lab Automation, Inc. All rights reserved.
           </p>
         </div>
       </div>

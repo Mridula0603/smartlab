@@ -15,7 +15,7 @@ function HowItWorks() {
       title: "Automated Control & Alerts",
       description:
         "Based on collected data, automation triggers control lab devices like lights, AC, or security locks. Faculty and admins receive instant alerts for anomalies or safety concerns.",
-      image: "/images/g_block.jpeg",
+      image: "/images/tiet.jpeg",
     },
     {
       number: "3",

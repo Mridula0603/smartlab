@@ -21,15 +21,16 @@ function HeroSection() {
   return (
     <>
       {/* Slideshow Section */}
-      <section className="relative w-full flex items-center justify-center mt-12 overflow-hidden">
-        <div className="w-full max-w-7xl mx-auto">
-          <img
-            src={slideshowImages[current]}
-            alt={`Slide ${current + 1}`}
-            className="w-full h-[50vh] object-cover rounded-xl shadow transition-all duration-700"
-          />
-        </div>
-      </section>
+      <section className="relative w-full flex items-center justify-center mt-20 overflow-hidden">
+  <div className="w-full max-w-7xl mx-auto">
+    <img
+      src={slideshowImages[current]}
+      alt={`Slide ${current + 1}`}
+      className="w-full h-[50vh] object-cover rounded-xl shadow transition-all duration-700"
+    />
+  </div>
+</section>
+
       {/* Text Section Below Slideshow */}
       <section className="w-full flex items-center justify-center bg-gray-50 dark:bg-gray-900 px-4 py-10">
         <div className="w-full max-w-7xl mx-auto">
