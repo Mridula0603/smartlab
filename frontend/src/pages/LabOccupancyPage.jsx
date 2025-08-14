@@ -44,7 +44,7 @@ function LabOccupancyPage() {
             <span className="text-blue-700 font-bold">{humanOccupancy.length}</span> seats.
           </div>
           <Link
-            to="/analytics"
+            to="/upload-section"
             className="mt-2 inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg shadow transition"
           >
             Go to Analytics
@@ -73,7 +73,7 @@ function LabOccupancyPage() {
             <span className="text-purple-700 font-bold">{pcOccupancy.length}</span> PCs.
           </div>
           <Link
-            to="/analytics"
+            to="/upload-section"
             className="mt-2 inline-block bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg text-lg shadow transition"
           >
             Go to Analytics
